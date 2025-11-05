@@ -1,0 +1,56 @@
+--------------- In-class Exercises ----------------
+Exercise 1: Select form and invitation elements
+1. Create a new file: main.js
+2. In index.html, use script tags to link to the new file
+In main.js:
+3. Declare a constant: bdayForm
+Set its value to #bday-form using .querySelector()
+4. Declare a constant: invitation
+Set its value to #invitation using .querySelector()
+5. Log bdayForm and invitation in the console
+
+
+Exercise 2: Stub in a function to generate the invitation
+In main.js:  
+1. Create a function: generate, with one parameter: event
+2. Inside the function, prevent the default form behavior and log event in the console
+3. Outside the function, add an event listener to bdayForm
+Make it call generate on the submit event
+
+
+Exercise 3
+There are 5 form inputs. Inside function generate, 
+for each input:
+1. Create a variable. Set its value to:
+query select the input by its id, and get its value
+2. Log the 5 variables in the console
+
+Exercise 4
+Look inside the div with class "text", find the ids of the 5 span tags. Inside function generate: 
+1. Set the textContent of: birthday-person, date, time, and details to the value you got from the corresponding form input
+2. Set the innerHTML of #email to a string containing an anchor tag concatenated with the value you got from the corresponding form input, like this:
+`<a href="mailto:${_____}"> ${_____} </a>`
+
+Exercise 5
+Hide the form and show the invitation on submit
+Inside function generate:  
+1. Hide the form using the this keyword
+Use the style and display properties, like this: this.style.display = "none";
+2. Show the invitation by setting its style property to display "block"
+
+
+--------------- Practice Session ----------------
+Exercise 1
+1. In index.html, link to this file.
+2. In this file, select the form by its id and assign it a variable.
+3. Create a function: generateMadLib with one parameter: event.
+4. Inside the function, prevent the form from reloading the page, and log event in the console.
+5. Test the function by adding an event listener to the form that calls generateMadLib when the form is submitted.
+
+Exercise 2
+1. Inside function generateMadLib, get the value of all 4 inputs and assign each of them a variable.
+2. Use the below madlib sentence to create a template literal containing the values from the form inputs where indicated.
+3. Set the innerHTML of the mad-lib p tag to the madlib text.
+4. Test your madlib! Share with friends, etc. */
+
+"I went on a picnic. I was eating my sandwich when a <span> adjective </span> <span> noun </span> crawled up my shorts. <br />I screamed <span> adverb </span>! I'll never <span> verb </span> again."
